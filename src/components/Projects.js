@@ -2,7 +2,19 @@ import React from "react";
 import posterImg from "../assets/poster.jpeg"; // Poster image
 
 const projects = [
-  
+
+  {
+    title: "TradeDesk – AI Stock Trading & Advising Platform",
+    role: "Individual Project",
+    link: "https://tradedesk-l6ec.vercel.app/",
+    description: "Built a full-stack AI-powered stock trading and advisory platform using LangGraph with 4 specialized AI agents coordinated by a supervisor agent, integrating Bright Data MCP for real-time web research. Developed a React–FastAPI dashboard for live NSE market tracking with JWT authentication, bcrypt password hashing, and refresh token management, maintaining API response times under 500ms. Containerized the frontend, backend, and MongoDB using Docker and deployed on Render."
+  },
+  {
+    title: "TalentGraph – AI-Powered Talent Intelligence Platform",
+    role: "Individual Project",
+    link: "https://talent-graph-tau.vercel.app/",
+    description: "Developed an AI-powered talent intelligence platform leveraging LLMs and agent orchestration to streamline talent discovery and candidate evaluation. Built intelligent workflows for processing candidate information, extracting relevant skills, and matching profiles against role requirements. Integrated AI-driven analysis and structured data processing to improve candidate discovery, automate evaluation workflows, and deliver actionable talent insights."
+  },  
   {
     title: "TaskFlow Pro – Full-Stack Task Management System",
     role: "Individual Project | Buffalo, New York | June 2025 – Aug 2025 ",

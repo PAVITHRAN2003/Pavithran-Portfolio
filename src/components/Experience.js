@@ -3,14 +3,14 @@ import React from "react";
 const experiences = [
   {
     role: "Software Engineer",
-    company: "Alvora AI",
-    duration: "Aug 2025 – Present",
+    company: "Copani LLC",
+    duration: "May 2026 – Present",
     description: "Built a RAG-based chatbot using LLMs with a retrieval pipeline, validated on 200+ test queries, improving response relevance by 40%. Engineered a mentor-matching system using cosine similarity and Elasticsearch, reducing matching latency from 8s to 2.8s. Optimized prompt engineering pipelines and containerized Django services with Docker and Kubernetes, cutting environment setup time to under 2 minutes. Developed a Django-based frontend for user onboarding, validation, and data storage, securely managing 250+ mentor and user records."
   },
   {
     role: "Research Assistant",
     company: "University at Buffalo - Computer Systems and AI Research Lab, Buffalo, NY",
-    duration: "May 2025 – Present",
+    duration: "May 2025 – May 2026",
     description: "Built a 16-node multi-agent pipeline on HPC infrastructure for explainable medical AI, achieving 90% accuracy in automated report generation. Deployed a real-time RAG application via REST APIs and Hugging Face, containerized with Docker and Kubernetes, reducing inference latency by 30%. Designed a GraphRAG reasoning engine using LangChain, LangGraph, and Neo4j, improving retrieval precision by 40%."
   },
   {
